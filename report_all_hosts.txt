@@ -1,0 +1,4 @@
+Host: idmsync-001.iad3.staging.cidm.rackspace.net
+Memory Total (MB): 128272
+Swap Info (total used free): 2047 0 2047
+-----------------------------------------------

@@ -1,0 +1,18 @@
+sudo yum install epel-release
+sudo yum install python36
+curl https://bootstrap.pypa.io/pip/3.6/get-pip.py -o get-pip.py
+sudo python3.6 get-pip.py
+pip3.6 --version
+pip3.6 install ansible
+ansible --version
+sudo yum install git
+git clone rs-ansible
+cd rs-ansible
+ansible-playbook -i inventory --diff playbooks/update_local_hosts.yaml
+...
+playbooks/test_inventory.yaml
+playbooks/install-ds-idmrepo.yaml
+playbooks/install-idm.yaml
+playbooks/install-ds-usr.yaml
+playbooks/install-ds-fed.yaml
+
